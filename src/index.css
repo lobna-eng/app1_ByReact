@@ -1,0 +1,19 @@
+.navbar-nav .nav-link.active {
+  border: none;
+  border-radius: 5px;
+  background-color: #1abc9c;
+
+  width: fit-content;
+}
+
+.form-control:focus {
+  box-shadow: none !important;
+}
+
+body {
+  padding-top: 90px;
+}
+/* Note */
+.form-control:focus + label {
+  color: #1abc9c !important;
+}
